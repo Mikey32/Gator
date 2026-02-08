@@ -1,6 +1,6 @@
 This application will require postgres and go installed.
 
-To install run "go install gator" from your CLI
+To install run "go build -o gator" from your CLI
 
 You'll need to set up a config file with the correct postgres string. Adjust your login and password if necessary.
 
